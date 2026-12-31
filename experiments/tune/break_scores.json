@@ -1,0 +1,71 @@
+{
+  "elapsed_s": 16.549348100001225,
+  "threshold": 0.56,
+  "stats": {
+    "train": {
+      "rows": 51784,
+      "speakers": 145,
+      "boundaries": 9080,
+      "internal_slots": 558189,
+      "ids_sha": "c3a749a508a534dc749f996a583ed46fb79f12ce4ff7d3777b24b12e4f89ceb2"
+    },
+    "dev": {
+      "rows": 4635,
+      "speakers": 13,
+      "boundaries": 729,
+      "internal_slots": 48569,
+      "ids_sha": "82c600bcb0028d92c1867811943fb4f0bb18361d94a1ff3294fab2b31510140b"
+    },
+    "test": {
+      "rows": 5291,
+      "speakers": 15,
+      "boundaries": 902,
+      "internal_slots": 57131,
+      "ids_sha": "502a4aa3232e60d5c5b3366083159da5a2c6583cd707182de996774cffae8122"
+    }
+  },
+  "dev": {
+    "tp": 356,
+    "fp": 410,
+    "fn": 373,
+    "precision": 0.46475195822454307,
+    "recall": 0.4883401920438957,
+    "f1": 0.4762541806020067
+  },
+  "peak_allocated": 254726656,
+  "parameters": 271747,
+  "test": {
+    "no_break": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 902,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "every_8": {
+      "tp": 96,
+      "fp": 4703,
+      "fn": 806,
+      "precision": 0.020004167534903104,
+      "recall": 0.10643015521064302,
+      "f1": 0.033678302052271535
+    },
+    "bigru": {
+      "tp": 415,
+      "fp": 506,
+      "fn": 487,
+      "precision": 0.4505971769815418,
+      "recall": 0.46008869179600886,
+      "f1": 0.4552934722984092
+    },
+    "yomi": {
+      "tp": 51,
+      "fp": 584,
+      "fn": 851,
+      "precision": 0.08031496062992126,
+      "recall": 0.0565410199556541,
+      "f1": 0.06636304489264802
+    }
+  }
+}

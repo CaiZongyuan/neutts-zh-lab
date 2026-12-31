@@ -1,0 +1,110 @@
+{
+  "seeds": [
+    42,
+    73,
+    104
+  ],
+  "conditions": [
+    {
+      "n": 640,
+      "arm": "weak",
+      "slots": 6576,
+      "major": 262,
+      "speakers": null
+    },
+    {
+      "n": 640,
+      "arm": "human",
+      "slots": 6576,
+      "major": 76,
+      "speakers": 24
+    },
+    {
+      "n": 640,
+      "arm": "blend",
+      "slots": 6576,
+      "major": 76,
+      "speakers": 24
+    },
+    {
+      "n": 640,
+      "arm": "quiet",
+      "slots": 6576,
+      "major": 76,
+      "speakers": 24
+    },
+    {
+      "n": 1000,
+      "arm": "weak",
+      "slots": 15787,
+      "major": 710,
+      "speakers": null
+    },
+    {
+      "n": 1000,
+      "arm": "human",
+      "slots": 15787,
+      "major": 387,
+      "speakers": 121
+    },
+    {
+      "n": 4000,
+      "arm": "weak",
+      "slots": 62695,
+      "major": 2832,
+      "speakers": null
+    },
+    {
+      "n": 4000,
+      "arm": "human",
+      "slots": 62695,
+      "major": 1586,
+      "speakers": 123
+    },
+    {
+      "n": 12000,
+      "arm": "weak",
+      "slots": 186402,
+      "major": 8368,
+      "speakers": null
+    },
+    {
+      "n": 12000,
+      "arm": "human",
+      "slots": 186402,
+      "major": 4599,
+      "speakers": 124
+    }
+  ],
+  "labels": "Binary internal major $ vs other; acoustic = 100ms near reference CTC gap. Blend 75% human 25% acoustic.",
+  "data": "Nested 1k/4k/12k exact length pairs. Separate 640 pairs based on measured train only. Distinct dev/test speakers.",
+  "selection": "All 30 frozen trials. 7 epochs. Each threshold 0.01..0.99, dev max F1 separately on full human and eligible acoustic. Mean across seeds, no winning seed selection.",
+  "files": {
+    "collect.py": "224fc7d665c0ee31ac3befd21c6917ec90815999fd33b6f76f1e0c83f7d4f27d",
+    "measure.py": "4898c44606370d0242fc2297db99c615ab7cae4aaf985a4f0718c23eb6c910fd",
+    "citrinet.py": "0295075daf5fb1c8e1fd2d8f9bdf4845bb92819a1da02a3bd0707410cf77aebf",
+    "manifest.json": "bd06101509cead0d07353c983a15eb68aeefd6c64e2142c05ee8afa541a07de4",
+    "measurements.jsonl": "59faf3608b9872ab7db43315ba37b0bad260c27180d0edd18760d229ac6123c7",
+    "training_ids.json": "4816492a4c333ba8a120af16f8171a1a0bd6c432ebf2d5a98aa4a2e290bd0ec5",
+    "learn.py": "898dd41df54272dc2dc83df8f48ce2bf0aa52a2b05c5697effe7eca8a1f591ad",
+    "compact.py": "65bc2fdddfa90b9d63a1017bc06f8e9345b38f3046d4750324f612388f756cb6",
+    "compact-vocab.json": "c8d572e5c01181ac15985c529d2019a22631eda94fd92c136c421fb06f14e1ea",
+    "cpp-train.sent": "6029a6881e97e79163d0e66879e8c47eb83b6a4e208b3f5622ed2029a160dc39",
+    "prosody.txt": "bef434b147b596ebcdc5bb7cb38fe47eefc8ef0864ebcf0899b837a97895d4af",
+    "breaks.py": "cf11fd365710f2d69282a37350d2193172a7dcc8f28bb842aed713a94b5cb3e3"
+  },
+  "measurement_counts": {
+    "train": 917,
+    "dev": 153,
+    "test": 246
+  },
+  "alignment_failures": {
+    "greedy_mismatch": 59,
+    "out_of_vocab": 1
+  },
+  "dev_test_hashes": {
+    "dev": "82c600bcb0028d92c1867811943fb4f0bb18361d94a1ff3294fab2b31510140b",
+    "test": "502a4aa3232e60d5c5b3366083159da5a2c6583cd707182de996774cffae8122"
+  },
+  "start": "2026-12-30T23:02:02.440724+00:00"
+}

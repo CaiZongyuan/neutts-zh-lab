@@ -1,0 +1,98 @@
+{
+  "start": "2026-12-30T23:32:23.123517+00:00",
+  "seeds": [
+    42,
+    73,
+    104
+  ],
+  "runs": [
+    [
+      "human",
+      24000
+    ],
+    [
+      "human",
+      51784
+    ],
+    [
+      "weak",
+      24000
+    ],
+    [
+      "weak",
+      33928
+    ],
+    [
+      "written",
+      56412
+    ]
+  ],
+  "sources": {
+    "human": {
+      "n": 51784,
+      "gaps": 558189,
+      "ids_sha": "0f24f70f498a3cb6a89ea1601cb865b16b841df358bd973ade2f4844d500c221",
+      "texts_sha": "dac2023b50edd707f800761e80fc464c7ddb486f26529c27c284d725d6a1a504",
+      "major": 9080,
+      "positive_rows": 8293
+    },
+    "weak": {
+      "n": 33928,
+      "gaps": 807353,
+      "ids_sha": "724427685e4a44ba45414b7fc45a71d014e66445fa3622051b2e753440567896",
+      "texts_sha": "da75f0d7d915107ae1409bf0206b0ec69d5194d75721df5ae514fafb9808f720",
+      "major": 39313,
+      "positive_rows": 24423
+    },
+    "human_dev": {
+      "n": 4635,
+      "gaps": 48569,
+      "ids_sha": "82c600bcb0028d92c1867811943fb4f0bb18361d94a1ff3294fab2b31510140b",
+      "texts_sha": "426aad360507632782e01fab51d10d0681b280caeb69c9499ba60f6fb06bb6ff",
+      "major": 729,
+      "positive_rows": 676
+    },
+    "human_test": {
+      "n": 5291,
+      "gaps": 57131,
+      "ids_sha": "502a4aa3232e60d5c5b3366083159da5a2c6583cd707182de996774cffae8122",
+      "texts_sha": "a01a26014849b6fa68738a8580439af64b26582e49670351bc165066c2e53e0d"
+    },
+    "written": {
+      "n": 56412,
+      "gaps": 541337,
+      "ids_sha": "2e75228965a1254e310398a914343a6d4be2bc79640220dbac585d0e79b86b9b",
+      "texts_sha": "f129993217640cc594ebab7eda3492f1817388a0532e26de15e5395f2102129f",
+      "major": 10870,
+      "positive_rows": 9575
+    },
+    "written_dev": {
+      "n": 7115,
+      "gaps": 67112,
+      "ids_sha": "08e1af014dfb261e2a5abd898d2ea0c4955483f519b8b28d59e97e65b635ffa5",
+      "texts_sha": "84cee4a46d90d676d9cb050b6040e673a7b49dd49bc12798d79fe0739f06ee5d",
+      "major": 1260,
+      "positive_rows": 1116
+    },
+    "written_test": {
+      "n": 7038,
+      "gaps": 67014,
+      "ids_sha": "6d38c6935df08cbac87be6d200a058a6d9648af168a8d728b5c35193b6a3e29b",
+      "texts_sha": "8a3d3d23829648a505da1edf0385c1b38beda9d65d3b02122b27aa5cf576ec38"
+    }
+  },
+  "rejected": {
+    "alphabet_or_length": 18819,
+    "duplicate_or_short": 183
+  },
+  "training": "Nested human and CPP streams extend the original matched 12k with a seeded permutation of unused training IDs. No more exact length pairing at larger sizes. CPP maximum 39 characters. Tatoeba fresh standalone arm. Prior vocabulary, character + word-edge BiGRU, 7 epochs, batch 128, positive weight 8, cosine AdamW, dev-major F1 threshold, three seeds.",
+  "evaluation": "AISHELL-3 speaker-held test, Tatoeba sentence-held test and prior 36 plus fresh 48 written prompts. Mean across seeds. No test-based selection. Separate acoustic threshold only for diagnostics.",
+  "files": {
+    "study_data.py": "2a2fb4b6b949cfd7a91c1d75bcd2bece36c4e52f85b7bf13b1231448286fa0c7",
+    "sweep.py": "6ab88c2a8869a36499eddf0a7e877dc9c099ffc6c693f3804d557f6a00ebdabd",
+    "holdout.tsv": "c031a0ed0d6973d20f6360a099bcaa27ef1684b296ac77f6f96dd3da93095dac",
+    "cmn_sentences_detailed.tsv.bz2": "75c63bf363f524c806fb4a62f25f7764fba047140cb52f8d4a54ed3443111ca3",
+    "attribution.tsv": "fdcc2817d8668fe05d716034a804f13fb211f7a9ed2f725612bb44735c2f91d4",
+    "learn.py": "898dd41df54272dc2dc83df8f48ce2bf0aa52a2b05c5697effe7eca8a1f591ad"
+  }
+}

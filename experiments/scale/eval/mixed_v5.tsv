@@ -1,0 +1,53 @@
+id	kind	target	text
+s01	software	webhook	付款成功之后再触发 webhook。
+s02	software	middleware	middleware 可以在转发前检查请求头。
+s03	software	snapshot	先留个 snapshot 再动磁盘分区吧。
+s04	software	renderer	这个 renderer 在低端手机上跑得动吗？
+s05	software	clipboard	我刚复制的内容还在 clipboard 里吗？
+s06	software	breakpoint	能不能在返回之前加一个 breakpoint？
+s07	software	dependency	这次升级又多了一个 dependency。
+s08	software	garbage collector	我们想知道 garbage collector 到底暂停了多久。
+s09	software	proxy	proxy 配好以后就可以访问内网了。
+s10	software	rollback	今晚万一出问题谁负责 rollback？
+s11	daily	passport	你把 passport 放进随身包了吗？
+s12	daily	boarding gate	屏幕上显示的 boarding gate 又换了。
+s13	daily	reservation	我想把明晚的 reservation 改到周六。
+s14	daily	gym	这家酒店的 gym 几点开门？
+s15	daily	brochure	门口有中文版的 brochure 吗？
+s16	daily	milkshake	给小朋友点一杯草莓 milkshake 吧。
+s17	daily	jacket	记得把我那件蓝色的 jacket 带回来。
+s18	daily	brunch	brunch 结束以后咱们去河边走走。
+s19	daily	playlist	开车的时候我一般听这个 playlist。
+s20	daily	cashier	cashier 说可以直接用手机付款。
+s21	software	frontend|backend	我们先把 frontend 和 backend 分开部署。
+s22	software	connection pool|timeout	观察一下 connection pool 是不是经常出现 timeout。
+s23	software	client|socket	等 client 断开以后再释放 socket。
+s24	software	compression|bundle	开启 compression 以后这个 bundle 小了很多。
+s25	software	callback|thread	这个 callback 是在哪个 thread 里面执行的？
+s26	software	container|registry	把刚打好的 container 推到私有 registry。
+s27	software	schema|migration	schema 改完以后还得写个 migration。
+s28	daily	museum|gallery	从 museum 走到 gallery 要几分钟？
+s29	daily	burger|fries	我想要一个 burger 再加一份 fries。
+s30	daily	receipt|refund	拿着 receipt 去柜台就能申请 refund。
+s31	daily	concert|ticket	下个月那场 concert 还有剩下的 ticket 吗？
+s32	daily	hostel|studio	我原来住在 hostel，现在租了一个 studio。
+s33	daily	voucher|buffet	这张 voucher 可以直接换一顿 buffet 吗？
+s34	daily	shampoo|conditioner	行李箱里有 shampoo，但是没带 conditioner。
+s35	software	archive|checksum|mirror	把 archive 下载好，先核对 checksum，再换到另一个 mirror。
+s36	software	queue|worker|retry	消息进入 queue 以后由 worker 消费，失败时自动 retry。
+s37	software	gateway|cluster|region	请求通过 gateway 进入 cluster，最后路由到指定的 region。
+s38	daily	salad|steak|dessert	先给我上 salad，然后是 steak，最后再点 dessert。
+s39	daily	shuttle|lobby|reception	下了 shuttle 就到酒店 lobby，右手边是 reception。
+s40	daily	flight|baggage|customs	等这趟 flight 落地，先拿 baggage 再过 customs。
+s41	acronym	TCP	这个连接用的是 TCP 吗？
+s42	acronym	JSON	请把结果保存成 JSON 格式。
+s43	acronym	CSS	CSS 加载失败会导致页面错位。
+s44	acronym	VPN	在家办公时我经常需要连接 VPN。
+s45	acronym	NFC	这张门禁卡支持 NFC 吗？
+s46	acronym	LCD	这块 LCD 的背光好像有点暗。
+s47	unit	MHz	这台收音机的频率调到九十 MHz。
+s48	unit	GHz	默认的时钟频率只有三 GHz。
+s49	unit	KB	单个图标不能超过八十 KB。
+s50	unit	MB	这个附件压缩以后还有六 MB。
+s51	unit	GB	电脑上还剩下十二 GB 的可用空间。
+s52	unit	TB	我们准备再买一块两 TB 的硬盘。

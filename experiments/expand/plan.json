@@ -1,0 +1,41 @@
+{
+  "source": "CAiRE/ASCEND",
+  "revision": "737e9800ae31be9932ba8464c80366559bd28424",
+  "shard_sha": [
+    "3d66ba76f324e0711b779cfb01ee4e772a24a929e1d77a2063cde0506f75976f",
+    "569f84f771c3637ca8535bd35e10e62feed2c240833534711909a9c04f51e589",
+    "aa76b7ef4a74ff111fd1d2573d0b69e6b6f901df6054618d8e5658a7a394523e"
+  ],
+  "corpus_sha": "b85743f9957af886d418d95d9f99d2e25cc7741e5eb6e6810c894f7d37d03a75",
+  "frozen": {
+    "local-data\\neu-zh\\expand\\mix\\mixed_v3.tsv": "69f8ccc7e26792e69ee48e0af32cca32bb57c54803906c84f43499acaee51686",
+    "local-data\\neu-zh\\tune\\mixed_v2.tsv": "1696cae07b2966312979652551b4cdf03a98442581a9683fc9fca68cac205dc7",
+    "local-data\\neu-zh\\expand\\breaks\\ood.tsv": "6dcdb76b8a95c88adfd74fbef61e7a8568357d2dbb1254dc6db8bd9896095cad",
+    "local-data\\neu-zh\\mix\\probes.tsv": "b500c1371d19907343f753ababd53e0abd4c07fe6ab6eed8d5e1c35be1e653f9",
+    "benchmarks\\tts\\listening-v1.tsv": "02291f41f6ef6e34f8031e6191ecd2ef5aeed48574993f6c42a60c4e77f2df06",
+    "local-data\\neu-zh\\tune\\test.json": "c183d49b999dc8aec0fc47f54f1813f4bb62b6632da099502b227df67bfc93e5",
+    "local-data\\neu-zh\\expand\\calibration.json": "9fafed9a7a61523bebc36d52eef3caaa6635941aaff7a0528d0295cde5fa2d43",
+    "local-data\\neu-zh\\expand\\mix\\selection.json": "7face941f5d3da52de99e147a70047966e9050b7fa3d378c7d33dc55d796359b",
+    "local-data\\neu-zh\\expand\\mix\\compare.py": "e32ea974b2557e2675f9fac40916401096d503d4291c0e9176d9d2c0c7cbe494",
+    "local-data\\neu-zh\\tune\\train\\shard_00000.pt": "f5b904602c2080f62874e62e0c824e76110da39471629ce3db43c446605cab51",
+    "target\\release\\speech.exe": "1cc246e581ca1406c2a5f385cd6dd42805315d620752b4dfd10520abbcefb7f3",
+    "local-data\\tinyasr.dll": "168a3433d72fa7e5465e6b2d597b5c30c6af95236bb357a4b7640adf3fc3e539"
+  },
+  "models": {
+    "neutts-backbone-q8_0.gguf": "03385d49ed39ff33cb560cb996b4d687c2bd504d9f9cc4bc1e829ee6deb7c119",
+    "neutts-voice-encoder-q8_0.gguf": "716fae94ff76eabd4dca162e6b07f37f4c8b020478bf67ee84dc0b7f9a7a4f08",
+    "neutts-decoder-q8_0.gguf": "3d08dd4dc9ba827b15aa14dc6e3f84bf5fee78d72f4e70ceb204090025bdc72d"
+  },
+  "seed": 42,
+  "steps": [
+    500,
+    1000,
+    2000
+  ],
+  "peak_lr": 1.5e-05,
+  "warmup": 75,
+  "batch": 4,
+  "schedule": "One stock-start run, cosine decay to 10%, 7 mixed utterances per 1 Mandarin replay. Same-speaker references. Frozen decoder and encoder. No changes to token IDs or inference settings.",
+  "dev_policy": "Keep 13 and 18 as validation speakers. Among the three Q8 exports maximize sum of entire-utterance English hits and exact English crops on 24 separate development sentences. Count a failed prompt as a miss. Break ties by fewer Han edits then lower fixed-noise validation loss then earlier step.",
+  "evaluation": "Mei seed 42, 1 CPU TTS thread on all v2/v3. Same fixed comparison harness for original and 50-step weights. Report native, old split, and separate fixed dev-chosen prefix strategy. Check 32 fixed Mandarin transcripts for regression. No target or checkpoint edits from test scores."
+}

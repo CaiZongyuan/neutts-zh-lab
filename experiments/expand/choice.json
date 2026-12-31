@@ -1,0 +1,26 @@
+{
+  "selected": "step500",
+  "sha": "85cf06325ba2850240e7e7ed5c519d56689ccd759d861ec85b9fdafd525ba301",
+  "ranks": {
+    "step500": [
+      19,
+      -32,
+      -1.315312147140503,
+      -500
+    ],
+    "step1000": [
+      18,
+      -26,
+      -1.3189553022384644,
+      -1000
+    ],
+    "step2000": [
+      17,
+      -18,
+      -1.3486448526382446,
+      -2000
+    ]
+  },
+  "policy": "Keep 13 and 18 as validation speakers. Among the three Q8 exports maximize sum of entire-utterance English hits and exact English crops on 24 separate development sentences. Count a failed prompt as a miss. Break ties by fewer Han edits then lower fixed-noise validation loss then earlier step.",
+  "plan_hash": "bc840e001c10a700440a28577db41d31a98630bc75696ec8dca1b2cb6b897c44"
+}

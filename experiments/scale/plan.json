@@ -1,0 +1,55 @@
+{
+  "seed": 42,
+  "arms": [
+    "prior500",
+    "prior1000",
+    "clean500",
+    "wide500",
+    "wide1000",
+    "plain750",
+    "marked750"
+  ],
+  "roles": {
+    "prior": "Reuse existing 500 and 1,000 summaries and Q8 models, 927 mixed clips and 123 Mandarin replay clips.",
+    "clean500": "Expanded natural mixed speech, clipping fraction <=0.1%, same setup as prior.",
+    "wide500/1000": "Also include speech up to 0.5% clipped samples. Same schedule up to 1,000. No change to dev speakers.",
+    "plain750/marked750": "Two independent fresh optimizers starting from wide500 Q8, 250 more updates with 1:1 mixed and larger Mandarin replay pool, same seed and pairing. Only marked adds commas after internal human major boundaries to Mandarin units. All waveform features identical."
+  },
+  "metrics": [
+    "Primary new: V5 52 prompts, Mei and Wei, matched whole-utterance MER and aligned English recall with paired prompt bootstrap.",
+    "Secondary repeats: full BlueMagpie cs_100, held-out ASCEND loss. Seed-TTS 32 ordinary and 32 hard Mandarin target texts to check retention.",
+    "Prosody: matched on human and out-of-domain holdouts; test no cue vs correct comma on 36 new marked locations and unmarked control words. Never train or select with test labels."
+  ],
+  "accounting": "Count every prompted synthesis. Existing 500-step model is the reference. All named experiments are retained, no promotion based on these tests.",
+  "hashes": {
+    "local-data\\neu-zh\\scale\\extra.jsonl": "5dda3ab08372503f8b7f436bbd3c37ce488b4ecb712fc728955214d616bdbe25",
+    "local-data\\neu-zh\\scale\\mandarin-input.json": "e31b37f04c40983aab2b451cccf8dc93fc4839a6544f661392e63fb16ba22ee4",
+    "local-data\\neu-zh\\scale\\data.json": "5ae97899cb696a8b7df64eb779383527842f4cd4c525c807b2ec5aca9a9f8db5",
+    "local-data\\neu-zh\\scale\\inputs.py": "fa2aa60bc3a74cf0028547f9a658b2e7acebef3412d49911b2d41d8bb9165f94",
+    "local-data\\neu-zh\\scale\\eval\\mixed_v5.tsv": "4b25201639cc1b4139b058c0983ea450ab6932bea91aaff1dd2063ed790c7298",
+    "local-data\\neu-zh\\scale\\eval\\run_v5.py": "7d9edb811f1ec6762ab76892494587ce2200c8ced9ff5d45f80133ed2afc45ae",
+    "local-data\\neu-zh\\scale\\prosody\\holdout.tsv": "c031a0ed0d6973d20f6360a099bcaa27ef1684b296ac77f6f96dd3da93095dac",
+    "local-data\\neu-zh\\study\\blue\\cs_100.txt": "3c7a7f57e5dd074063e2d4b6cbca661def75325a11290a72af542055d47950be",
+    "local-data\\neu-zh\\study\\blue\\evaluate.py": "d1d741680fdb99cdd6e94aebf160d5de22de90f3b625d359b1673110ab24093a",
+    "local-data\\neu-zh\\study\\external\\cases.jsonl": "3ff94a83861266df80ae07b7068c1819851c727c6534b2cc2bfc8272a9e91843",
+    "local-data\\neu-zh\\study\\external\\score.py": "b2047bbd8b4a838c46110472314a788f39021c8054b846456f94c9642729325c",
+    "local-data\\neu-zh\\study\\external\\seed_keys.txt": "0aa88a8a4587031716fdfb73445621caa44d608d2304e8f7055ffe8d612cd06d",
+    "local-data\\neu-zh\\study\\pause\\measurements.jsonl": "59faf3608b9872ab7db43315ba37b0bad260c27180d0edd18760d229ac6123c7",
+    "local-data\\neu-zh\\expand\\plan.json": "bc840e001c10a700440a28577db41d31a98630bc75696ec8dca1b2cb6b897c44",
+    "local-data\\neu-zh\\expand\\packed.json": "353e4cbeb72c4e519244b50c2e9ceb98bb26259e24e20c83986254d418674ba8",
+    "local-data\\neu-zh\\expand\\train.py": "22e98432b6e29019c7858618cd69f0447fc98908f8044bc0175fff4371abd4fd",
+    "local-data\\neu-zh\\expand\\train\\shard_00000.pt": "000843284f68b23d0dc32107d4fdbd29adb1a213f8820232743418334220158e",
+    "local-data\\neu-zh\\expand\\dev\\shard_00000.pt": "ed919679abd6c86814f5f404b7b311bbc18b13e4bac7ff49b5fc79116d0c5068",
+    "local-data\\neu-zh\\tune\\train\\shard_00000.pt": "f5b904602c2080f62874e62e0c824e76110da39471629ce3db43c446605cab51",
+    "local-data\\neu-zh\\tune\\test.json": "c183d49b999dc8aec0fc47f54f1813f4bb62b6632da099502b227df67bfc93e5",
+    "target\\release\\speech.exe": "1cc246e581ca1406c2a5f385cd6dd42805315d620752b4dfd10520abbcefb7f3",
+    "local-data\\tinyasr.dll": "168a3433d72fa7e5465e6b2d597b5c30c6af95236bb357a4b7640adf3fc3e539",
+    "local-data\\neu-zh\\expand\\step500\\neutts-backbone-q8_0.gguf": "85cf06325ba2850240e7e7ed5c519d56689ccd759d861ec85b9fdafd525ba301",
+    "local-data\\neu-zh\\expand\\step1000\\neutts-backbone-q8_0.gguf": "095adf31e5c4e03e97cb362eb49336fd1419621269e739d78e3ab3cb597ef698"
+  },
+  "assets": {
+    "neutts-backbone-q8_0.gguf": "03385d49ed39ff33cb560cb996b4d687c2bd504d9f9cc4bc1e829ee6deb7c119",
+    "neutts-decoder-q8_0.gguf": "3d08dd4dc9ba827b15aa14dc6e3f84bf5fee78d72f4e70ceb204090025bdc72d",
+    "neutts-voice-encoder-q8_0.gguf": "716fae94ff76eabd4dca162e6b07f37f4c8b020478bf67ee84dc0b7f9a7a4f08"
+  }
+}

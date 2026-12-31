@@ -1,0 +1,92 @@
+{
+  "paired_ms": {
+    "comma": {
+      "interval95": [
+        -2.5,
+        6.111111111111111
+      ],
+      "mean_delta": 1.6666666666666667
+    },
+    "raw": {
+      "interval95": [
+        -10.833333333333334,
+        3.888888888888889
+      ],
+      "mean_delta": -2.5
+    }
+  },
+  "summary": {
+    "marked750/comma": {
+      "extra100": 6,
+      "failures": 0,
+      "median": 130.0,
+      "n": 36,
+      "pre_relative": 1.3333333333333333,
+      "protected_long": 1,
+      "quiet100": 36
+    },
+    "marked750/control": {
+      "extra100": 2,
+      "failures": 0,
+      "n": 12,
+      "protected_long": 1
+    },
+    "marked750/raw": {
+      "extra100": 11,
+      "failures": 0,
+      "median": 10.0,
+      "n": 36,
+      "pre_relative": 1.0,
+      "protected_long": 1,
+      "quiet100": 3
+    },
+    "plain750/comma": {
+      "extra100": 7,
+      "failures": 0,
+      "median": 130.0,
+      "n": 36,
+      "pre_relative": 1.4583333333333335,
+      "protected_long": 1,
+      "quiet100": 34
+    },
+    "plain750/control": {
+      "extra100": 2,
+      "failures": 0,
+      "n": 12,
+      "protected_long": 1
+    },
+    "plain750/raw": {
+      "extra100": 10,
+      "failures": 0,
+      "median": 10.0,
+      "n": 36,
+      "pre_relative": 1.0,
+      "protected_long": 1,
+      "quiet100": 4
+    },
+    "wide500/comma": {
+      "extra100": 6,
+      "failures": 0,
+      "median": 130.0,
+      "n": 36,
+      "pre_relative": 1.3333333333333333,
+      "protected_long": 1,
+      "quiet100": 33
+    },
+    "wide500/control": {
+      "extra100": 2,
+      "failures": 0,
+      "n": 12,
+      "protected_long": 1
+    },
+    "wide500/raw": {
+      "extra100": 10,
+      "failures": 0,
+      "median": 5.0,
+      "n": 36,
+      "pre_relative": 1.0,
+      "protected_long": 0,
+      "quiet100": 5
+    }
+  }
+}

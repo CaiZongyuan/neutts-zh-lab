@@ -1,0 +1,67 @@
+{
+  "frozen_utc": "2026-12-30T23:41:34.036900+00:00",
+  "elapsed_s": 14.321330199993099,
+  "selected": {
+    "read": {
+      "arm": "human-51784",
+      "members": [
+        "51784-human-42.safetensors",
+        "51784-human-73.safetensors",
+        "51784-human-104.safetensors"
+      ],
+      "alpha": 0.0,
+      "cut": 0.67,
+      "utility": 0.5387596899224806,
+      "human": 0.5387596899224806,
+      "written": 0.25112443778110943
+    },
+    "written": {
+      "arm": "joint-pair",
+      "members": [
+        "joint-42.safetensors",
+        "joint-audio-42.safetensors",
+        "joint-73.safetensors",
+        "joint-audio-73.safetensors",
+        "joint-104.safetensors",
+        "joint-audio-104.safetensors"
+      ],
+      "alpha": 1.0,
+      "cut": 0.72,
+      "utility": 0.6184994045256054,
+      "human": 0.22825330549756437,
+      "written": 0.6184994045256054
+    },
+    "balanced": {
+      "arm": "joint-pair",
+      "members": [
+        "joint-42.safetensors",
+        "joint-audio-42.safetensors",
+        "joint-73.safetensors",
+        "joint-audio-73.safetensors",
+        "joint-104.safetensors",
+        "joint-audio-104.safetensors"
+      ],
+      "alpha": 0.5,
+      "cut": 0.55,
+      "utility": 0.4980048238108105,
+      "human": 0.45636052481460354,
+      "written": 0.5396491228070175
+    }
+  },
+  "files": {
+    "plan.json": "07b53b804c2d6a599a191dc70f4ffc2f2abab435431c769761beeb76eec42b6a",
+    "joint-plan.json": "228339fb34d97047eb58fa4ec201990606aae3e705269e9a2a7dca381a7de105",
+    "protocol.json": "fb6ec3fee5db5b0acc733be1b39b0b84ef2853ba5c7f2c17b6efdca21abe42b0",
+    "sweep-complete.json": "0bf30795de4c8e989de3537513f14b74a3c7413999db6a581c4101cc750cc0fe",
+    "joint-complete.json": "c3a5ee4dd438ad43a201e1e334c4c2f1df3f0ca7509f2c9fc58b2a701e175be2",
+    "study_data.py": "2a2fb4b6b949cfd7a91c1d75bcd2bece36c4e52f85b7bf13b1231448286fa0c7",
+    "prosody_model.py": "36bab5d4db07b5ed190dd08be69a07608c49e9bd5ec1f458de44d59fa2e21325",
+    "multitask.py": "2180506dbf11d0e4af8436938771b9f330656cb988571257b9a24b91441c641a",
+    "sweep.py": "6ab88c2a8869a36499eddf0a7e877dc9c099ffc6c693f3804d557f6a00ebdabd",
+    "calibration.json": "3e37046b9aedca1bc744f386d46e912a2527b44347f7f16846b58ee85f61f0dd",
+    "holdout.tsv": "c031a0ed0d6973d20f6360a099bcaa27ef1684b296ac77f6f96dd3da93095dac"
+  },
+  "torch_version": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+  "trials": 21
+}

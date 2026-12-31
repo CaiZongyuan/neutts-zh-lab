@@ -1,0 +1,43 @@
+id	kind	target	text
+x01	word	cache	请先清空本地 cache。
+x02	word	buffer	buffer 满了以后还会继续收包吗？
+x03	word	debugger	我在 debugger 里找到了崩溃的原因。
+x04	word	latency	latency 降下来之后再试着增加并发数。
+x05	word	firewall	是不是公司那边改了 firewall 的配置？
+x06	word	compiler	我怀疑问题出在 compiler。
+x07	word	plugin	装好 plugin 以后需要重启编辑器。
+x08	word	sandbox	sandbox 只允许读取临时文件。
+x09	word	backup	昨晚的 backup 还在吗？
+x10	word	pipeline	能不能跳过这一步直接重跑整个 pipeline？
+x11	word	dashboard	把昨天的统计结果放到 dashboard 上吧。
+x12	word	firmware	新买的耳机提示我要更新 firmware。
+x13	word	microphone	microphone 的增益太高了。
+x14	word	transcript	麻烦把这段访谈的 transcript 也发我一份。
+x15	word	invoice	我们在等对方补发上个月的 invoice。
+x16	word	podcast	podcast 那一期讲的是旅途见闻。
+x17	word	scanner	前台的 scanner 好像又卡住了。
+x18	word	laptop	我下班的时候忘了拿 laptop。
+x19	word	bluetooth	检查一下 bluetooth 是否已经打开。
+x20	word	downloader	downloader 遇到网络中断会自动重试。
+x21	phrase	pull request	等测试通过就可以合并这个 pull request。
+x22	phrase	load balancer	load balancer 能识别异常节点吗？
+x23	phrase	memory leak	这次卡顿可能跟 memory leak 有关。
+x24	phrase	code review	下午的 code review 提前半个小时开始。
+x25	phrase	background noise	我最想消除的是那段录音里的 background noise。
+x26	phrase	feature flag	feature flag 可以按用户分组开启。
+x27	phrase	unit test	这个分支还有一个 unit test 没有通过。
+x28	phrase	security patch	今晚维护的时候顺便装上最新的 security patch。
+x29	phrase	virtual private network	这里的 virtual private network 要怎么配置？
+x30	phrase	packet loss	packet loss 明显增加了。
+x31	phrase	continuous integration	团队这个季度打算引入 continuous integration。
+x32	phrase	search engine	这个 search engine 什么时候开始支持语音输入？
+x33	acronym	CPU	CPU 温度太高会影响性能吗？
+x34	acronym	USB	这根线接到右边的 USB 接口。
+x35	acronym	DNS	访问不了网站时可以先检查 DNS。
+x36	acronym	SDK	我们准备给 SDK 增加一个示例。
+x37	acronym	HTML	HTML 文件保存在临时目录里。
+x38	acronym	HTTP	客户端发送的是普通的 HTTP 请求。
+x39	identifier	setVolume	这个按钮会调用 setVolume。
+x40	identifier	loadConfig	loadConfig 失败时应该给出提示。
+x41	identifier	readFile	麻烦确认 readFile 有没有处理空文件。
+x42	identifier	maxRetries	你把 maxRetries 改成多少了？

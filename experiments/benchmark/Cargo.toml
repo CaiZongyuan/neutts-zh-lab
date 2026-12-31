@@ -1,0 +1,11 @@
+[workspace]
+
+[package]
+name = "neu-zh-cpp"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+serde_json = "=1.0.150"
+zh_frontend = { git = "https://github.com/kevinzhow/mili-tts.git", rev = "bda66e16983d871b4c7719f634ad3a4f7cfffc18", features = ["neural-yomi"] }

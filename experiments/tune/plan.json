@@ -1,0 +1,24 @@
+{
+  "version": "neu-zh-v1",
+  "test_sha": "c183d49b999dc8aec0fc47f54f1813f4bb62b6632da099502b227df67bfc93e5",
+  "freeze": "Before any acoustic weight updates",
+  "evaluation": "32 lowest SHA-256(neu-zh-v1/<id>) distinct 8–19 Han texts from AISHELL-3 test. TinyASR zh-Hans, beam 4, two threads, verbatim. NFKC lower alphanumeric character edit distance micro CER. Count exact strings. All synthesis failures count as full deletions.",
+  "arms": "Stock Q8 and one 50-update Q8 backbone, stock decoder, Mei, Mandarin, seed 42, 4 threads. Retain original generation settings. No automatic promotion.",
+  "training": "Exclude all protected texts and prosody dev/test. One validation clip in 8 by hash per speaker, no weight selection on test. 50 steps, lr 1e-5, batch 4, full backbone, no students trained from evaluation labels.",
+  "breaks": "Speaker hash train/dev/test split, exclude train/dev overlaps with test. Predict internal major breaks vs other, exclude final character. Select threshold with dev F1 only. Compare no split, evenly spaced 8 characters, Yomi strong, and character BiGRU.",
+  "python": "3.12.13",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "hashes": {
+    "train.jsonl": "3d5c86d47da7a731dd3fe54865e7f13c5161a9dec4b942810fe568ff8cfeefd1",
+    "heldout_content.txt": "3cd4504905becdbe4efb90b530fad0eb38e5ef7a7b2d09cf136d1ee22f53917f",
+    "prosody.txt": "bef434b147b596ebcdc5bb7cb38fe47eefc8ef0864ebcf0899b837a97895d4af",
+    "test.sent": "c34e2073b0c7e468b92903b021a7d42bacc87f88ea6c06863e9fa5cdfd727cbe",
+    "probes.tsv": "b500c1371d19907343f753ababd53e0abd4c07fe6ab6eed8d5e1c35be1e653f9",
+    "quick-test.jsonl": "ceb4e79a41783f639b748c6bdddfd5fe6a2404885d224dfce86dc9902aa458de",
+    "neutts-backbone-q8_0.gguf": "03385d49ed39ff33cb560cb996b4d687c2bd504d9f9cc4bc1e829ee6deb7c119",
+    "neutts-voice-encoder-q8_0.gguf": "716fae94ff76eabd4dca162e6b07f37f4c8b020478bf67ee84dc0b7f9a7a4f08",
+    "neutts-decoder-q8_0.gguf": "3d08dd4dc9ba827b15aa14dc6e3f84bf5fee78d72f4e70ceb204090025bdc72d",
+    "tinyasr.dll": "168a3433d72fa7e5465e6b2d597b5c30c6af95236bb357a4b7640adf3fc3e539",
+    "speech.exe": "1cc246e581ca1406c2a5f385cd6dd42805315d620752b4dfd10520abbcefb7f3"
+  }
+}

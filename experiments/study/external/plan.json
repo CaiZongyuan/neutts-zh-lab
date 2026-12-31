@@ -1,0 +1,67 @@
+{
+  "sources": {
+    "ordinary": {
+      "url": "https://huggingface.co/datasets/zhaochenyang20/seed-tts-eval/resolve/8f5e1aa2a35d42f42e940074c1983358b9491f89/zh/meta.lst",
+      "git_blob": "6e62b43c89da309db5c500e33b3c1f6d0f14b683",
+      "rows": 2020,
+      "bytes": 360327,
+      "sha256": "86b14ae63229615dee73583887a7452a3e68ab3959b1eb5adae132bcddb89d28",
+      "rejected": {
+        "duplicate": 319
+      },
+      "eligible": 1701,
+      "selected": 32,
+      "min_chars": 13,
+      "max_chars": 27
+    },
+    "hard": {
+      "url": "https://huggingface.co/datasets/zhaochenyang20/seed-tts-eval/resolve/8f5e1aa2a35d42f42e940074c1983358b9491f89/zh/hardcase.lst",
+      "git_blob": "5b90a4e6ec1e0ed953fa4f8764e6ce12c57522c3",
+      "rows": 400,
+      "bytes": 113817,
+      "sha256": "ebae4e77fb558f3e0e2123c33a6420301438138e65fe4b271677527cbdbec07e",
+      "rejected": {
+        "duplicate": 40
+      },
+      "eligible": 360,
+      "selected": 32,
+      "min_chars": 19,
+      "max_chars": 139
+    }
+  },
+  "upstream": "752f4297f090c46bb1a55a1f7439e5944ddefe8d",
+  "mirror": "8f5e1aa2a35d42f42e940074c1983358b9491f89",
+  "license": "CC BY 4.0 on SGLang Omni mirror card",
+  "order": "First 32 unique NFKC alphanumeric keys by SHA-256(salt + split + dash + 4-digit one-based line), ordinary before hard",
+  "salt": "speech-runtime/seed-tts-zh-v1/",
+  "reserved_count": 171897,
+  "exclusions": {
+    "local-data\\neu-zh\\data\\train.jsonl": "3d5c86d47da7a731dd3fe54865e7f13c5161a9dec4b942810fe568ff8cfeefd1",
+    "local-data\\neu-zh\\tune\\ascend\\train.jsonl": "a239651aad58a155be02a9efd2178ca583da2c7d8e1a99a0acdafdd943f51e36",
+    "local-data\\neu-zh\\expand\\corpus.jsonl": "b85743f9957af886d418d95d9f99d2e25cc7741e5eb6e6810c894f7d37d03a75",
+    "local-data\\neu-zh\\mix\\quick-test.jsonl": "ceb4e79a41783f639b748c6bdddfd5fe6a2404885d224dfce86dc9902aa458de",
+    "local-data\\neu-zh\\data\\mixed_train_text.jsonl": "d5517b6244a14ea1a3aaa81d38cbb77d725bd38b14c4c031fff24e198e59616e",
+    "local-data\\neu-zh\\data\\content.txt": "ed70f67d5558124ee22e609260177eaf20aa63391dd9df8df0a7e22b9213aca0",
+    "local-data\\neu-zh\\data\\heldout_content.txt": "3cd4504905becdbe4efb90b530fad0eb38e5ef7a7b2d09cf136d1ee22f53917f",
+    "local-data\\neu-zh\\data\\prosody.txt": "bef434b147b596ebcdc5bb7cb38fe47eefc8ef0864ebcf0899b837a97895d4af",
+    "local-data\\neu-zh\\expand\\breaks\\cpp-train.sent": "6029a6881e97e79163d0e66879e8c47eb83b6a4e208b3f5622ed2029a160dc39",
+    "local-data\\neu-zh\\benchmark\\cpp\\test.sent": "c34e2073b0c7e468b92903b021a7d42bacc87f88ea6c06863e9fa5cdfd727cbe",
+    "local-data\\neu-zh\\mix\\probes.tsv": "b500c1371d19907343f753ababd53e0abd4c07fe6ab6eed8d5e1c35be1e653f9",
+    "local-data\\neu-zh\\tune\\mixed_v2.tsv": "1696cae07b2966312979652551b4cdf03a98442581a9683fc9fca68cac205dc7",
+    "local-data\\neu-zh\\expand\\mix\\mixed_v3.tsv": "69f8ccc7e26792e69ee48e0af32cca32bb57c54803906c84f43499acaee51686",
+    "local-data\\neu-zh\\expand\\breaks\\ood.tsv": "6dcdb76b8a95c88adfd74fbef61e7a8568357d2dbb1254dc6db8bd9896095cad",
+    "benchmarks\\tts\\listening-v1.tsv": "02291f41f6ef6e34f8031e6191ecd2ef5aeed48574993f6c42a60c4e77f2df06"
+  },
+  "seed_keys_sha": "0aa88a8a4587031716fdfb73445621caa44d608d2304e8f7055ffe8d612cd06d",
+  "cases_sha": "3ff94a83861266df80ae07b7068c1819851c727c6534b2cc2bfc8272a9e91843",
+  "freeze_sha": "063a5317e42907b6831068cc986c972f314e26f2328ec54e925818044b4f9153",
+  "model": "Mei seed 42 CPU 2 synthesis threads, 24 kHz, telemetry off",
+  "arms": [
+    "stock",
+    "step500",
+    "stock_front",
+    "step500_front"
+  ],
+  "front": "Use existing Yomi >=.80 guarded homophone bridge and split into groups on punctuation once the next clause would exceed 20 spoken chars. Join with 110 ms silence after a period or question, 60 ms otherwise, retaining at most 18 ms outer edge padding per clip and 5 ms fades.",
+  "score": "TinyASR zh-Hans raw_text beam 4 no hints, NFKC lowercase alphanumeric character edit rate and pypinyin 0.56.0 projected syllable errors with and without tone, sentence exact match, RTF, failure and truncation counts. Missing readbacks are empty."
+}

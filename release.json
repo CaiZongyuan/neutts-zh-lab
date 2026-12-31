@@ -1,0 +1,25 @@
+{
+  "backbone": "plain750",
+  "base_model": "neuphonic/neutts-mini-1",
+  "base_revision": "0d00c58515ae2063ef41a9781a64005a0bab6ed0",
+  "neutts_version": "2.0.1",
+  "release": "v1.0.0",
+  "repo": "RickC1999/neutts-zh-experiments",
+  "revision": "1f3927f14d5dae9616fdb732064d8d97e003c121",
+  "sample_rate": 24000,
+  "sha256": {
+    "neutts-backbone-q8_0.gguf": "518f43ae5dafd2a5b2cc0ecba40d364ff6bfc1c12bd587309d624ee716961a98",
+    "neutts-decoder-q8_0.gguf": "3d08dd4dc9ba827b15aa14dc6e3f84bf5fee78d72f4e70ceb204090025bdc72d",
+    "prosody/config.json": "2c68d33084dc6e080b56e2eeaa0762d587efa2d52c807039082c3b07ac6ac433",
+    "prosody/written.safetensors": "3558152b6b987dd836ee4a2487743dd0184a38d82fbc2159f78fb154dc4aefee"
+  },
+  "weight_source_sha256": "570c91aaccb030002144fd1743def322c969fe116aa30d3128b7427e47aeeeba",
+  "written_ensemble_sources": {
+    "joint-104.safetensors": "7ab7ca90cec13385c6f0b327dc5ba1a5c0756d0ed2d2f65dd39a8c7930cc5225",
+    "joint-42.safetensors": "bc5e161c2081d0a01bc59e00f5fa0eeab6f7cf7b77734aaa35594e00ac8fe9e5",
+    "joint-73.safetensors": "266b915e44eec91edf6fa8b9656cab6c5e3c8732b9d9a050f7f4483b7861e4fe",
+    "joint-audio-104.safetensors": "f4a17715f1dd8cc34992a1e0bbe0d862933ee6b699f4670a658a46118560f0f3",
+    "joint-audio-42.safetensors": "021321c5ce1ef6f34748369f3e03d70553e5f38eab30770a7bf48785d424f557",
+    "joint-audio-73.safetensors": "6e99f04e9a5de88ad6ac12344be81d4783d0f8602217324272a5bb53a0fd1e2d"
+  }
+}

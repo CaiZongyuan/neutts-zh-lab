@@ -1,0 +1,37 @@
+id	kind	target	text
+z01	word	terminal	我在 terminal 里执行这条命令就可以了吗？
+z02	word	kernel	更新以后再检查一次 kernel。
+z03	word	cursor	cursor 移到行尾以后记得保存。
+z04	word	encoder	这里的 encoder 能单独运行吗？
+z05	word	decoder	能不能先把这段声音传给 decoder？
+z06	word	tablet	那个 tablet 就放在书架上。
+z07	word	headset	headset 连上电脑之后声音小了很多。
+z08	word	contract	麻烦你今天把 contract 发给我。
+z09	word	discount	会员现在还有没有 discount？
+z10	word	elevator	elevator 停在一楼了。
+z11	word	portfolio	这是我今年新做的 portfolio。
+z12	word	barcode	收银台扫不出来这个 barcode。
+z13	word	budget	这次旅行的 budget 大概多少？
+z14	word	folder	你先打开刚才新建的 folder。
+z15	word	extension	这个扩展叫 extension 吗？
+z16	word	prototype	上周做的 prototype 今天能演示吗？
+z17	word	sensor	sensor 需要安装在门口。
+z18	word	script	可以把它写成一个 script。
+z19	word	spreadsheet	帮我把这几行内容放进 spreadsheet 里面。
+z20	word	coupon	结账的时候记得出示 coupon。
+z21	phrase	error message	出现这条 error message 的时候你在做什么？
+z22	phrase	input device	先选择正确的 input device。
+z23	phrase	remote desktop	我能用 remote desktop 连到那台电脑吗？
+z24	phrase	volume button	volume button 按下去之后就卡住了。
+z25	phrase	shipping label	打印出来的 shipping label 在哪儿？
+z26	phrase	profile settings	请在 profile settings 里面修改昵称。
+z27	phrase	power adapter	记得带上笔记本的 power adapter。
+z28	phrase	access token	这个 access token 已经过期了。
+z29	phrase	code editor	我想换一个轻量的 code editor。
+z30	phrase	offline mode	offline mode 在飞机上也能使用。
+z31	acronym	PDF	这份 PDF 可以打印成双面吗？
+z32	acronym	SQL	我把 SQL 查询改了一遍。
+z33	acronym	HDMI	你把 HDMI 线插到左边的接口。
+z34	identifier	getProfile	调用 getProfile 之前要先登录。
+z35	identifier	resetTimer	点击按钮时执行 resetTimer。
+z36	identifier	parseInput	请描述 parseInput 的参数。

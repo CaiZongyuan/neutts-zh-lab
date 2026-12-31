@@ -1,0 +1,338 @@
+{
+  "scores": {
+    "stock": {
+      "mer_pct": 19.417,
+      "english_pct": 28.834,
+      "en_hits": 47,
+      "errors": 213,
+      "sim_mean": 0.5906,
+      "v4_whole": 7,
+      "v4_exact": 3,
+      "aishell_edits": 46,
+      "ordinary": {
+        "cer": 3.241,
+        "edits": 21,
+        "syllable_err": 1.235,
+        "truncated": 0
+      },
+      "hard": {
+        "cer": 19.161,
+        "edits": 297,
+        "syllable_err": 9.484,
+        "truncated": 0
+      }
+    },
+    "small": {
+      "mer_pct": 9.298,
+      "english_pct": 71.166,
+      "en_hits": 116,
+      "errors": 102,
+      "sim_mean": 0.5967,
+      "v4_whole": 16,
+      "v4_exact": 10,
+      "aishell_edits": 52,
+      "ordinary": {
+        "cer": 2.623,
+        "edits": 17,
+        "syllable_err": 1.235,
+        "truncated": 0
+      },
+      "hard": {
+        "cer": 32.71,
+        "edits": 507,
+        "syllable_err": 25.29,
+        "truncated": 1
+      }
+    },
+    "middle": {
+      "mer_pct": 7.84,
+      "english_pct": 74.847,
+      "en_hits": 122,
+      "errors": 86,
+      "sim_mean": 0.5831,
+      "v4_whole": 17,
+      "v4_exact": 11,
+      "aishell_edits": 48,
+      "ordinary": {
+        "cer": 2.932,
+        "edits": 19,
+        "syllable_err": 1.235,
+        "truncated": 0
+      },
+      "hard": {
+        "cer": 22.323,
+        "edits": 346,
+        "syllable_err": 13.355,
+        "truncated": 1
+      }
+    },
+    "full": {
+      "mer_pct": 6.108,
+      "english_pct": 79.141,
+      "en_hits": 129,
+      "errors": 67,
+      "sim_mean": 0.6041,
+      "v4_whole": 20,
+      "v4_exact": 12,
+      "aishell_edits": 52,
+      "ordinary": {
+        "cer": 3.241,
+        "edits": 21,
+        "syllable_err": 1.235,
+        "truncated": 0
+      },
+      "hard": {
+        "cer": 23.871,
+        "edits": 370,
+        "syllable_err": 16.516,
+        "truncated": 1
+      }
+    },
+    "balanced": {
+      "mer_pct": 7.566,
+      "english_pct": 73.62,
+      "en_hits": 120,
+      "errors": 83,
+      "sim_mean": 0.5874,
+      "v4_whole": 18,
+      "v4_exact": 6,
+      "aishell_edits": 50,
+      "ordinary": {
+        "cer": 3.858,
+        "edits": 25,
+        "syllable_err": 1.543,
+        "truncated": 0
+      },
+      "hard": {
+        "cer": 23.871,
+        "edits": 370,
+        "syllable_err": 15.677,
+        "truncated": 1
+      }
+    },
+    "split": {
+      "mer_pct": 8.569,
+      "english_pct": 71.779,
+      "en_hits": 117,
+      "errors": 94,
+      "sim_mean": 0.6139,
+      "v4_whole": 22,
+      "v4_exact": 23
+    }
+  },
+  "blue_deltas": {
+    "stock-to-small": {
+      "mer_pp": -10.119,
+      "mer_interval": [
+        -13.028,
+        -7.04
+      ],
+      "english_pp": 42.332,
+      "english_interval": [
+        33.758,
+        50.92
+      ]
+    },
+    "stock-to-full": {
+      "mer_pp": -13.309,
+      "mer_interval": [
+        -16.123,
+        -10.45
+      ],
+      "english_pp": 50.307,
+      "english_interval": [
+        41.557,
+        59.006
+      ]
+    },
+    "small-to-middle": {
+      "mer_pp": -1.458,
+      "mer_interval": [
+        -3.985,
+        0.91
+      ],
+      "english_pp": 3.681,
+      "english_interval": [
+        -2.381,
+        9.869
+      ]
+    },
+    "middle-to-full": {
+      "mer_pp": -1.732,
+      "mer_interval": [
+        -3.42,
+        -0.179
+      ],
+      "english_pp": 4.294,
+      "english_interval": [
+        -1.191,
+        9.677
+      ]
+    },
+    "small-to-full": {
+      "mer_pp": -3.19,
+      "mer_interval": [
+        -5.679,
+        -0.912
+      ],
+      "english_pp": 7.975,
+      "english_interval": [
+        2.299,
+        13.94
+      ]
+    },
+    "balanced-to-full": {
+      "mer_pp": -1.458,
+      "mer_interval": [
+        -3.22,
+        0.275
+      ],
+      "english_pp": 5.521,
+      "english_interval": [
+        -0.592,
+        11.25
+      ]
+    },
+    "split-to-full": {
+      "mer_pp": -2.461,
+      "mer_interval": [
+        -4.876,
+        -0.091
+      ],
+      "english_pp": 7.362,
+      "english_interval": [
+        -0.633,
+        15.232
+      ]
+    }
+  },
+  "seed_deltas": {
+    "stock/ordinary": {
+      "delta_pp": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "gains": 0,
+      "losses": 0
+    },
+    "small/ordinary": {
+      "delta_pp": -0.617,
+      "interval": [
+        -1.227,
+        -0.152
+      ],
+      "gains": 4,
+      "losses": 0
+    },
+    "middle/ordinary": {
+      "delta_pp": -0.309,
+      "interval": [
+        -1.07,
+        0.447
+      ],
+      "gains": 4,
+      "losses": 2
+    },
+    "full/ordinary": {
+      "delta_pp": 0.0,
+      "interval": [
+        -0.917,
+        1.025
+      ],
+      "gains": 4,
+      "losses": 3
+    },
+    "balanced/ordinary": {
+      "delta_pp": 0.617,
+      "interval": [
+        -0.155,
+        1.515
+      ],
+      "gains": 1,
+      "losses": 4
+    },
+    "group/ordinary": {
+      "delta_pp": -0.154,
+      "interval": [
+        -1.208,
+        0.791
+      ],
+      "gains": 4,
+      "losses": 4
+    },
+    "g2p/ordinary": {
+      "delta_pp": 0.154,
+      "interval": [
+        0.0,
+        0.482
+      ],
+      "gains": 0,
+      "losses": 1
+    },
+    "stock/hard": {
+      "delta_pp": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "gains": 0,
+      "losses": 0
+    },
+    "small/hard": {
+      "delta_pp": 13.548,
+      "interval": [
+        6.805,
+        21.042
+      ],
+      "gains": 7,
+      "losses": 16
+    },
+    "middle/hard": {
+      "delta_pp": 3.161,
+      "interval": [
+        -0.208,
+        6.63
+      ],
+      "gains": 7,
+      "losses": 17
+    },
+    "full/hard": {
+      "delta_pp": 4.71,
+      "interval": [
+        -0.319,
+        9.678
+      ],
+      "gains": 9,
+      "losses": 12
+    },
+    "balanced/hard": {
+      "delta_pp": 4.71,
+      "interval": [
+        0.423,
+        9.371
+      ],
+      "gains": 8,
+      "losses": 16
+    },
+    "group/hard": {
+      "delta_pp": -2.516,
+      "interval": [
+        -6.093,
+        -0.213
+      ],
+      "gains": 12,
+      "losses": 4
+    },
+    "g2p/hard": {
+      "delta_pp": 0.065,
+      "interval": [
+        -0.665,
+        0.994
+      ],
+      "gains": 3,
+      "losses": 2
+    }
+  },
+  "resampling": "10,000 paired sentence draws, seed 448, two-sided percentile intervals, fixed training run and voice."
+}

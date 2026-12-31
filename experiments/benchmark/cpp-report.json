@@ -1,0 +1,112 @@
+{
+  "cpp_revision": "170526efad0a3ef9b55a9ad4579f73218f9be06c",
+  "cpp_test_sha256": {
+    "test.sent": "c34e2073b0c7e468b92903b021a7d42bacc87f88ea6c06863e9fa5cdfd727cbe",
+    "test.lb": "1101ba8bb0842b4fe273690c4c1899cdaf656ee1d79ebba4fb8dc10fbcc598f8"
+  },
+  "hashes": {
+    "run.py": "e8335bcbf671abdf17d3178bb846bed6079c1eb82bf7db75845fa664053aa199",
+    "main.rs": "945a5c579c7e0f301d8951b5ad3d2749c8e3e6f874c3581044ebeaea1fe5a7c0",
+    "Cargo.lock": "c2ea8a0600a124801a91d7f60da6a5298cd70dd05fb2d2897e9512f89d4481c3",
+    "mili-yomi-zh-q8_0.gguf": "3b0047ca00e52fbb7b19c74f8d8ccabff23720aa92dfbd1479df695614a54003",
+    "neu-zh-cpp.exe": "d81e18a0866b92a9fa636147e67fff5a56e120ae968cc8f63cee2a8aba41e8b3"
+  },
+  "neutts_dll_sha256": "33a324e76351ba5c9cb02845c2e643258ffbb0b50cb2caed4291dc997ed0d7bd",
+  "cpp_all": {
+    "rows": 10254,
+    "scores": {
+      "rule": {
+        "correct": 9943,
+        "wrong_or_missing": 311,
+        "missing": 0,
+        "accuracy_pct": 96.967
+      },
+      "yomi": {
+        "correct": 10065,
+        "wrong_or_missing": 189,
+        "missing": 30,
+        "accuracy_pct": 98.1568
+      }
+    }
+  },
+  "han_and_punctuation": {
+    "rows": 7198,
+    "scores": {
+      "stock": {
+        "correct": 6457,
+        "wrong_or_missing": 741,
+        "missing": 0,
+        "accuracy_pct": 89.7055
+      },
+      "rule": {
+        "correct": 6976,
+        "wrong_or_missing": 222,
+        "missing": 0,
+        "accuracy_pct": 96.9158,
+        "fixed": 587,
+        "regressed": 68
+      },
+      "yomi": {
+        "correct": 7061,
+        "wrong_or_missing": 137,
+        "missing": 20,
+        "accuracy_pct": 98.0967,
+        "fixed": 669,
+        "regressed": 65
+      },
+      "overlay": {
+        "correct": 7053,
+        "wrong_or_missing": 145,
+        "missing": 0,
+        "accuracy_pct": 97.9856,
+        "fixed": 637,
+        "regressed": 41
+      }
+    }
+  },
+  "aligned": {
+    "rows": 7198,
+    "scores": {
+      "stock": {
+        "correct": 6457,
+        "wrong_or_missing": 741,
+        "missing": 0,
+        "accuracy_pct": 89.7055
+      },
+      "rule": {
+        "correct": 6976,
+        "wrong_or_missing": 222,
+        "missing": 0,
+        "accuracy_pct": 96.9158,
+        "fixed": 587,
+        "regressed": 68
+      },
+      "yomi": {
+        "correct": 7061,
+        "wrong_or_missing": 137,
+        "missing": 20,
+        "accuracy_pct": 98.0967,
+        "fixed": 669,
+        "regressed": 65
+      },
+      "overlay": {
+        "correct": 7053,
+        "wrong_or_missing": 145,
+        "missing": 0,
+        "accuracy_pct": 97.9856,
+        "fixed": 637,
+        "regressed": 41
+      }
+    }
+  },
+  "per_call": {
+    "stock": {
+      "p50_ms": 0.0511,
+      "p95_ms": 0.0855
+    },
+    "yomi": {
+      "p50_ms": 6.9489,
+      "p95_ms": 12.1566
+    }
+  }
+}

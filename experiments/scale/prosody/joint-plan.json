@@ -1,0 +1,15 @@
+{
+  "start": "2026-12-30T23:35:52.324880+00:00",
+  "seeds": [
+    42,
+    73,
+    104
+  ],
+  "training": "Six fixed epochs each. Shared 112-wide bidirectional GRU with word-edge and distance embeddings. Heads predict human major, any human boundary, CPP punctuation and Tatoeba punctuation. Matched audio variant adds per-gap rate-normalized stretch, absolute F0 change and clip rate regression losses on 917 recordings. No test selection.",
+  "files": {
+    "plan.json": "07b53b804c2d6a599a191dc70f4ffc2f2abab435431c769761beeb76eec42b6a",
+    "multitask.py": "2180506dbf11d0e4af8436938771b9f330656cb988571257b9a24b91441c641a",
+    "acoustic.py": "ac9703aa492fba71352f17017b6f3351ea36f3b22b4376a0ed4448a08461f6ae",
+    "acoustics.jsonl": "deeeb5ab85dfccb33b7c0e9bedbfa5f893db614360f487d1ab0b8180b897e53d"
+  }
+}

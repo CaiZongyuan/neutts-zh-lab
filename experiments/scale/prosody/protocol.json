@@ -1,0 +1,31 @@
+{
+  "created": "2026-12-30T23:38:34.106926+00:00",
+  "hashes": {
+    "scale\\prosody\\holdout.tsv": "c031a0ed0d6973d20f6360a099bcaa27ef1684b296ac77f6f96dd3da93095dac",
+    "scale\\prosody\\plan.json": "07b53b804c2d6a599a191dc70f4ffc2f2abab435431c769761beeb76eec42b6a",
+    "scale\\prosody\\joint-plan.json": "228339fb34d97047eb58fa4ec201990606aae3e705269e9a2a7dca381a7de105",
+    "scale\\prosody\\prosody_model.py": "36bab5d4db07b5ed190dd08be69a07608c49e9bd5ec1f458de44d59fa2e21325",
+    "expand\\breaks\\predictor.py": "44cf8ba197af56d4bf9c81d9e1291cf62dfa8a398d3c52b404b8bc4ca827599f",
+    "expand\\breaks\\release.json": "c28d5d41ca8e4d1158e40ee286ad0342ace47ad48520680bebd424971bcb4112",
+    "expand\\breaks\\ood.tsv": "6dcdb76b8a95c88adfd74fbef61e7a8568357d2dbb1254dc6db8bd9896095cad",
+    "expand\\breaks\\compact.safetensors": "52dea63a4df654b607ffd03a8b630265b035e36dbed12083ef9955e7cf1bc7dd",
+    "tune\\breaks.safetensors": "629fc5a87af17de942702634642fc446a7487e3851284c80a2fccaf7c0881963",
+    "mix\\probes.tsv": "b500c1371d19907343f753ababd53e0abd4c07fe6ab6eed8d5e1c35be1e653f9",
+    "mix\\probe.py": "e6f65efd0efa73f9c2b942bae6820f906656e54e24745ec9ee6ad3584b125948",
+    "tune\\common.py": "18ce6d76f4017a1a0b3498399b5217041826b2a18df7140f88832414f0f00f9e",
+    "study\\pause\\training_ids.json": "4816492a4c333ba8a120af16f8171a1a0bd6c432ebf2d5a98aa4a2e290bd0ec5",
+    "study\\pause\\test.json": "20121129c6d9800de19d3714aefdd5980c3dffdcce5d1abfa02e4b8e89693fd5"
+  },
+  "test_size": {
+    "aishell": 5291,
+    "tatoeba": 7038,
+    "old": 36,
+    "new": 48
+  },
+  "systems": "Prior fixed ensemble at original threshold. Individual seeded binary and multihead trials. 3-seed means per condition, optional mean of both joint triples. No test selection.",
+  "calibration": "Read mode: maximize major F1 on AISHELL dev. Written mode: maximize Tatoeba dev punctuation F1. Balanced: maximize mean of both dev F1 values with a single shared threshold and mixture of heads. Grid thresholds 0.01..0.99. Head mixture increments .25. Choose highest dev score, ties fewer members then original order.",
+  "measures": "Nonfinal gap precision/recall/F1, unmarked word and annotated minor cuts. Legacy 36 and fresh 48 with protected words: exact primary target F1, misses, extras, protected cuts and accidental cuts in 12 controls. Known alternate breaks can count as extras.",
+  "recording": "Retained 246 test recordings: inspect CTC peak intervals, local-rate stretch, coarse F0 reset and quiet by human label. Report missing pitch pairs. Training has no reference features at inference.",
+  "audio": "Mei 2.0.1 stock Q8, seed 42, two CPU threads, one zh call per unique spoken string. Raw, previous, read, written and balanced. Use mix/probe.py pause_metrics for target quiet >=100ms, same zh-Hans TinyASR readback as earlier, alphanumeric NFKC character edits. Failure counts as a full deletion. Preserve each waveform. No selection on new or previous prompts.",
+  "uncertainty": "Matched descriptive 95% percentile bootstrap for all three modes vs previous, resampling held-out speakers for AISHELL and cases for OOD. Fixed seed 173 and 10000 replicates. No retraining in bootstrap."
+}

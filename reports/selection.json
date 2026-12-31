@@ -1,0 +1,102 @@
+{
+  "candidates": {
+    "expand/step1000": {
+      "combined": 18,
+      "crop": 7,
+      "han_edits": 26,
+      "sha256": "095adf31e5c4e03e97cb362eb49336fd1419621269e739d78e3ab3cb597ef698",
+      "whole": 11
+    },
+    "expand/step2000": {
+      "combined": 17,
+      "crop": 6,
+      "han_edits": 18,
+      "sha256": "57ff479b82a33d9f4bb574776e433a15de320adc111ba0dc8555b90e9c83f2c9",
+      "whole": 11
+    },
+    "expand/step500": {
+      "combined": 19,
+      "crop": 7,
+      "han_edits": 32,
+      "sha256": "85cf06325ba2850240e7e7ed5c519d56689ccd759d861ec85b9fdafd525ba301",
+      "whole": 12
+    },
+    "scale/clean500": {
+      "combined": 20,
+      "crop": 7,
+      "han_edits": 19,
+      "sha256": "0b8348b4c40e29abd33320852432b54b531d246fc2c34b043067377be4146962",
+      "whole": 13
+    },
+    "scale/marked750": {
+      "combined": 26,
+      "crop": 10,
+      "han_edits": 20,
+      "sha256": "a03bc29deb474dc332ab877c9df925ce6c8c5ac562e15beb1b1e3f230cfe2c46",
+      "whole": 16
+    },
+    "scale/plain750": {
+      "combined": 26,
+      "crop": 10,
+      "han_edits": 16,
+      "sha256": "570c91aaccb030002144fd1743def322c969fe116aa30d3128b7427e47aeeeba",
+      "whole": 16
+    },
+    "scale/wide1000": {
+      "combined": 25,
+      "crop": 8,
+      "han_edits": 22,
+      "sha256": "f076a1c2129772325941a5fe957a34e36ca30cd5b88d019df8d33f25485876f0",
+      "whole": 17
+    },
+    "scale/wide500": {
+      "combined": 26,
+      "crop": 12,
+      "han_edits": 26,
+      "sha256": "6a05ccb3ba06d68c412d6f110b69815e529748fb18776433465a0130f9f46561",
+      "whole": 14
+    },
+    "study/balanced": {
+      "combined": 18,
+      "crop": 6,
+      "han_edits": 25,
+      "sha256": "15080af2b257aa7ef423149aa9fc17b869b77c28590958005a9d59421c75fa9e",
+      "whole": 12
+    },
+    "study/middle": {
+      "combined": 21,
+      "crop": 8,
+      "han_edits": 40,
+      "sha256": "708bbe749ec87d79dcc6bb5de1ec401c4a3d25ad1e5500ef0f532008060bfd81",
+      "whole": 13
+    },
+    "study/small": {
+      "combined": 16,
+      "crop": 4,
+      "han_edits": 37,
+      "sha256": "5f09c4ce744f44229adf3322e050896bf2178be214af28ae91deb6e3d30af8f1",
+      "whole": 12
+    },
+    "tune/ascend/candidate": {
+      "combined": 10,
+      "crop": 2,
+      "han_edits": 32,
+      "sha256": "4023b941eba10cdd4d8ff8a433c035a5692316aff9f3f42283beb98010d8d9da",
+      "whole": 8
+    },
+    "tune/candidate": {
+      "combined": 10,
+      "crop": 4,
+      "han_edits": 33,
+      "sha256": "84462ebcb13532a1faf2de7ea7a04d070582b398174274eed2d06f42a3ed83e6",
+      "whole": 6
+    }
+  },
+  "policy": "Use the original development rule on 13 candidate exports. Maximize the sum of whole-utterance English hits and exact English crops on 24 sentences from speakers 13 and 18. Count a failed prompt as a miss. Break ties by fewer Han edits, then lower fixed-noise validation loss, then earlier step. The first tie-break resolved this release.",
+  "probes": 24,
+  "reference_characters": 231,
+  "seed": 42,
+  "test_sha256": "9fafed9a7a61523bebc36d52eef3caaa6635941aaff7a0528d0295cde5fa2d43",
+  "voice": "mei",
+  "winner": "scale/plain750"
+}

@@ -1,0 +1,29 @@
+id	kind	target	text
+m01	word	browser	请把 browser 里的标签页关掉。
+m02	word	keyboard	这个 keyboard 支持蓝牙连接。
+m03	word	database	请先备份 database 再进行升级。
+m04	word	camera	打开 camera 之后再开始录像。
+m05	word	coffee	他点了一杯 coffee 然后回到座位。
+m06	word	password	输入 password 以后点击登录。
+m07	word	meeting	今天的 meeting 改到了下午。
+m08	word	sandwich	她想买个 sandwich 带去学校。
+m09	word	printer	那台 printer 刚刚用完了墨水。
+m10	word	server	请检查 server 是否正常运行。
+m11	word	project	这个 project 最近有什么进展？
+m12	word	cloud	请把照片同步到 cloud 里面。
+m13	phrase	machine learning	我正在学习 machine learning 的基本原理。
+m14	phrase	open source	我们很重视 open source 社区的反馈。
+m15	phrase	voice assistant	我想试试 voice assistant 的功能。
+m16	phrase	good morning	她先说了 good morning 然后挥了挥手。
+p01	clause	如果明天下雨	如果明天下雨我们就取消这次活动。
+p02	clause	等到会议结束以后	等到会议结束以后大家可以自由提问。
+p03	clause	虽然今天很冷	虽然今天很冷但是公园里依然有很多人。
+p04	clause	为了保证数据安全	为了保证数据安全请先备份所有文件。
+p05	clause	各位旅客请注意	各位旅客请注意开往上海的列车马上就要出发了。
+p06	clause	在正式开始之前	在正式开始之前我想先介绍一下今天的嘉宾。
+p07	clause	当你收到这条消息时	当你收到这条消息时我应该已经到家了。
+p08	clause	如果你有其他问题	如果你有其他问题可以随时联系我们。
+p09	clause	根据最新的天气预报	根据最新的天气预报今天晚上可能会有大雨。
+p10	clause	离开房间的时候	离开房间的时候记得关灯和锁门。
+p11	clause	先把牛奶倒进杯子里	先把牛奶倒进杯子里然后再加一点糖。
+p12	clause	尽管时间已经很晚了	尽管时间已经很晚了他还是决定把报告写完。
